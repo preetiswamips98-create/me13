@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 Every "Buy Now" button opens a pre-filled WhatsApp order message. Update the number in:
 
 ```
-constants/site.ts → whatsappNumber: "91XXXXXXXXXX"
+constants/site.ts → whatsappNumber: "918209417066"
 ```
 
 Replace `91XXXXXXXXXX` with your real WhatsApp Business number (country code + number, no `+` or spaces).

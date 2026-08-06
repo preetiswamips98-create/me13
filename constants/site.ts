@@ -6,9 +6,9 @@ export const SITE = {
   description:
     "Me13 crafts premium cotton sanitary pads designed for maximum comfort, protection and confidence — every single day of the month.",
   url: "https://me13.in",
-  whatsappNumber: "91XXXXXXXXXX",
+  whatsappNumber: "918209417066",
   email: "hello@me13.in",
-  phone: "+91XXXXXXXXXX",
+  phone: "+918209417066",
   address: "India",
   social: {
     instagram: "https://instagram.com/me13.in",
